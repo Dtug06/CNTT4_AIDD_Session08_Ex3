@@ -35,10 +35,10 @@ Phần này Nam đã ghi trong lúc hỏi đáp với agent (bản minh họa do
 
 ## 3. Duyệt spec
 
-- Tên tệp spec: ...
-- `node check.mjs spec <tệp spec>` lần đầu (bản agent viết): ...
-- Điều đã sửa khi duyệt (nhờ agent sửa hay tự sửa tay, sửa gì): ...
-- `node check.mjs spec <tệp spec>` sau khi sửa: ...
+- Tên tệp spec: docs/specs/task-search-filter.md
+- `node check.mjs spec <tệp spec>` lần đầu (bản agent viết): Kết quả: 6/7 mục đạt.
+- Điều đã sửa khi duyệt: nhờ Codex sửa qua một yêu cầu của người học; đối chiếu requester-notes và dữ liệu: loại việc không hạn khi lọc hạn, báo lỗi tham số lạ, ghi rõ việc của Hà, bổ sung kiểm khoảng trắng, làm rõ nguồn quyết định và mã hóa khoảng trắng trong URL.
+- `node check.mjs spec <tệp spec>` sau khi sửa: Kết quả: 7/7 mục đạt.
 
 ## 4. Lập plan
 
